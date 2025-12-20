@@ -4,13 +4,14 @@ import sys
 
 def convert_csv_to_json(csv_path, json_path):
     """
-    Converts a CSV file with song rules into a JSON file compatible with the moda structure.
+    Converts a CSV file with song rules into a JSON file compatible with the BTW Music Player structure.
     """
     all_rules = []
 
     condition_keys = [
         "dimension", "biome", "time_of_day", "is_in_combat",
-        "weather", "is_in_cave", "boss_type", "victory_after_boss"
+        "weather", "is_in_cave", "boss_type", "victory_after_boss", 
+        "is_low_health", "is_menu"
     ]
 
     try:
@@ -27,12 +28,17 @@ def convert_csv_to_json(csv_path, json_path):
                     "conditions": {}
                 }
 
+                title_value = row.get("title")
+                if title_value and title_value.strip():
+                    rule["title"] = title_value.strip()
+
                 for key in condition_keys:
                     value = row.get(key)
-                    if value:
-                        if value.lower() == 'true':
+                    if value and value.strip():
+                        val_lower = value.lower().strip()
+                        if val_lower == 'true':
                             rule["conditions"][key] = True
-                        elif value.lower() == 'false':
+                        elif val_lower == 'false':
                             rule["conditions"][key] = False
                         else:
                             rule["conditions"][key] = value
@@ -43,9 +49,12 @@ def convert_csv_to_json(csv_path, json_path):
             json.dump(all_rules, json_file, indent=2, ensure_ascii=False)
 
         print(f"Successfully converted {csv_path} on {json_path}")
+        print(f"Add {len(all_rules)} rules.")
 
     except FileNotFoundError:
         print(f"ERROR: FILE {csv_path} not found.")
+    except ValueError as e:
+        print(f"DATA ERROR: Check that the priorities are numbers. Details: {e}")
     except Exception as e:
         print(f"An unexpected error has occurred: {e}")
 

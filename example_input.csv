@@ -1,82 +1,82 @@
-file,priority,dimension,biome,time_of_day,is_in_combat,weather,is_in_cave,boss_type,victory_after_boss
-cave/chronicles_of_myrtana_silver_mine.ogg,40,,,,,,TRUE,,
-cave/diablo1_01_intro.ogg,40,,,,,,TRUE,,
-cave/diablo2_cave.ogg,40,,,,,,TRUE,,
-cave/diablo2_crypt.ogg,40,,,,,,TRUE,,
-cave/diablo2_wilderness.ogg,40,,,,,,TRUE,,
-cave/witcher_33_catacombs.ogg,40,,,,,,TRUE,,
-cave/witcher_39_outdoor.ogg,40,,,,,,TRUE,,
-combat/stronghold_stix_and_stones_medley.ogg,100,,,,TRUE,,,,
-combat/witcher_06_last_battle.ogg,100,,,,TRUE,,,,
-combat/witcher_06_last_battle.ogg,100,,,,TRUE,,,,
-combat/witcher_51_human_battle.ogg,100,,,,TRUE,,,,
-combat/witcher_52_monster_battle.ogg,100,,,,TRUE,,,,
-combat/boss/witcher2_the_wild_hunt.ogg,200,,,,,,,wither,
-combat/boss/witcher_04_mighty.ogg,200,,,,,,,wither,
-combat/boss/witcher_53_order_battle.ogg,200,,,,,,,wither,
-combat/boss/witcher2_the_wild_hunt.ogg,200,,,,,,,ender_dragon,
-combat/boss/witcher_04_mighty.ogg,200,,,,,,,ender_dragon,
-combat/boss/witcher_53_order_battle.ogg,200,,,,,,,ender_dragon,
-day/banished_1.ogg,10,overworld,,day,,,,,
-day/banished_10.ogg,10,overworld,,day,,,,,
-day/banished_11.ogg,10,overworld,,day,,,,,
-day/banished_12.ogg,10,overworld,,day,,,,,
-day/banished_13.ogg,10,overworld,,day,,,,,
-day/banished_15.ogg,10,overworld,,day,,,,,
-day/banished_2.ogg,10,overworld,,day,,,,,
-day/banished_3.ogg,10,overworld,,day,,,,,
-day/banished_4.ogg,10,overworld,,day,,,,,
-day/banished_5.ogg,10,overworld,,day,,,,,
-day/banished_8.ogg,10,overworld,,day,,,,,
-day/banished_9.ogg,10,overworld,,day,,,,,
-day/gothic1_05_old_camp.ogg,10,overworld,,day,,,,,
-day/gothic3_04_vista_point.ogg,10,overworld,,day,,,,,
-day/gothic3_15_myrtana_explore.ogg,10,overworld,,day,,,,,
-day/kam_01_spirit.ogg,10,overworld,,day,,,,,
-day/kam_02_busy.ogg,10,overworld,,day,,,,,
-day/kam_06_mercenary.ogg,10,overworld,,day,,,,,
-day/kam_08_the_queen.ogg,10,overworld,,day,,,,,
-day/kam_09_in_the_marketplace.ogg,10,overworld,,day,,,,,
-day/kam_10_on_the_battlefield.ogg,10,overworld,,day,,,,,
-day/kam_11_court_dance.ogg,10,overworld,,day,,,,,
-day/kam_15_at_court.ogg,10,overworld,,day,,,,,
-day/kam_16_entree.ogg,10,overworld,,day,,,,,
-day/kam_19_royal_quarters.ogg,10,overworld,,day,,,,,
-day/kam_20_aristocracy.ogg,10,overworld,,day,,,,,
-day/kam_21_at_the_harbor.ogg,10,overworld,,day,,,,,
-day/kam_24_household.ogg,10,overworld,,day,,,,,
-day/stronghold_castlejam.ogg,10,overworld,,day,,,,,
-day/stronghold_happy_times.ogg,10,overworld,,day,,,,,
-day/stronghold_two_mandolins.ogg,10,overworld,,day,,,,,
-day/stronghold_under_an_old_oak_tree.ogg,10,overworld,,day,,,,,
-desert/stronghold_crusader_a_strong_spice.ogg,15,overworld,desert,day,,,,,
-desert/stronghold_crusader_sandal_maker.ogg,15,overworld,desert,day,,,,,
-desert/stronghold_crusader_caravan_ambient.ogg,15,overworld,desert,,,,,,
-desert/stronghold_crusader_dar_meshq.ogg,15,overworld,desert,night,,,,,
-desert/stronghold_crusader_the_last_drop.ogg,15,overworld,desert,night,,,,,
-end/witcher2_souls_in_ruin.ogg,10,end,,,,,,,
-jungle/gothic1_08_swamp_at_night.ogg,15,overworld,jungle,,,,,,
-jungle/jungle_aztec_temple.ogg,15,overworld,jungle,night,,,,,
-jungle/jungle_inca_king.ogg,15,overworld,jungle,,,,,,
-nether/diablo1_05_caves.ogg,90,the_nether,,,,,,,
-nether/gothic2_38_isle_of_irdorath.ogg,90,the_nether,,,,,,,
-night/banished_14.ogg,10,overworld,,night,,,,,
-night/diablo1_02_town.ogg,10,overworld,,night,,,,,
-night/diablo_2_rogue_encampment.ogg,10,overworld,,night,,,,,
-night/gothic1_04_valley_of_mines_at_night.ogg,10,overworld,,night,,,,,
-night/gothic3_39_myrtana_at_night.ogg,10,overworld,,night,,,,,
-night/kam_18_struggle.ogg,10,overworld,,night,,,,,
-night/stronghold_darktime.ogg,10,overworld,,night,,,,,
-night/stronghold_exploration.ogg,10,overworld,,night,,,,,
-night/stronghold_journeys.ogg,10,overworld,,night,,,,,
-night/stronghold_paranoia.ogg,10,overworld,,night,,,,,
-night/valheim_black_forest.ogg,10,overworld,,night,,,,,
-night/witcher_13_an_ominous_place.ogg,10,overworld,,night,,,,,
-night/witcher_34_city.ogg,10,overworld,,night,,,,,
-swamp/creepy_swamp_music_murky_swamp.ogg,15,,swampland,night,,,,,
-swamp/dark_fantasy_music_the_cursed_lands.ogg,15,,swampland,night,,,,,
-swamp/mystery_woods_the_chronicles_of_myrtana.ogg,15,,swampland,night,,,,,
-swamp/swamp_music_haunted_marshes.ogg,15,,swampland,day,,,,,
-swamp/swamp_music_slithering_bog.ogg,15,,swampland,day,,,,,
-win/kam_14_fanfares.ogg,500,,,,,,,,wither
-win/kam_14_fanfares.ogg,500,,,,,,,,ender_dragon
+file,title,priority,dimension,biome,time_of_day,is_in_combat,weather,is_in_cave,boss_type,victory_after_boss,is_low_health,is_menu
+cave/chronicles_of_myrtana_silver_mine.ogg,Chronicles of Myrtana: Silver Mine,40,,,,,,TRUE,,,,
+cave/diablo1_01_intro.ogg,Diablo 1: Intro,40,,,,,,TRUE,,,,
+cave/diablo2_cave.ogg,Diablo 2: Cave,40,,,,,,TRUE,,,,
+cave/diablo2_crypt.ogg,Diablo 2: Crypt,40,,,,,,TRUE,,,,
+cave/diablo2_wilderness.ogg,Diablo 2: Wilderness,40,,,,,,TRUE,,,,
+cave/witcher_33_catacombs.ogg,Witcher 1: Catacombs,40,,,,,,TRUE,,,,
+cave/witcher_39_outdoor.ogg,Witcher 1: Outdoor,40,,,,,,TRUE,,,,
+combat/stronghold_stix_and_stones_medley.ogg,Stronghold Stix and Stones Medley,100,,,,TRUE,,,,,,
+combat/witcher_06_last_battle.ogg,Witcher 1: Last Battle,100,,,,TRUE,,,,,,
+combat/witcher_51_human_battle.ogg,Witcher 1: Human Battle,100,,,,TRUE,,,,,,
+combat/witcher_52_monster_battle.ogg,Witcher 1: Monster Battle,100,,,,TRUE,,,,,,
+combat/boss/witcher2_the_wild_hunt.ogg,Witcher 2: The Wild Hunt,200,,,,,,,wither,,,
+combat/boss/witcher_04_mighty.ogg,Witcher 1: Mighty,200,,,,,,,wither,,,
+combat/boss/witcher_53_order_battle.ogg,Witcher 1: Order Battle,200,,,,,,,wither,,,
+combat/boss/witcher2_the_wild_hunt.ogg,Witcher 2: The Wild Hunt,200,,,,,,,ender_dragon,,,
+combat/boss/witcher_04_mighty.ogg,Witcher 1: Mighty,200,,,,,,,ender_dragon,,,
+combat/boss/witcher_53_order_battle.ogg,Witcher 1: Order Battle,200,,,,,,,ender_dragon,,,
+day/banished_1.ogg,Banished 1,10,,,day,,,,,,,TRUE
+day/banished_10.ogg,Banished 10,10,,,day,,,,,,,TRUE
+day/banished_11.ogg,Banished 11,10,,,day,,,,,,,TRUE
+day/banished_12.ogg,Banished 12,10,,,day,,,,,,,TRUE
+day/banished_13.ogg,Banished 13,10,,,day,,,,,,,TRUE
+day/banished_15.ogg,Banished 15,10,,,day,,,,,,,TRUE
+day/banished_2.ogg,Banished 2,10,,,day,,,,,,,TRUE
+day/banished_3.ogg,Banished 3,10,,,day,,,,,,,TRUE
+day/banished_4.ogg,Banished 4,10,,,day,,,,,,,TRUE
+day/banished_5.ogg,Banished 5,10,,,day,,,,,,,TRUE
+day/banished_8.ogg,Banished 8,10,,,day,,,,,,,TRUE
+day/banished_9.ogg,Banished 9,10,,,day,,,,,,,TRUE
+day/gothic1_05_old_camp.ogg,Gothic 1: Old Camp,10,,,day,,,,,,,TRUE
+day/gothic3_04_vista_point.ogg,Gothic 3: Vista point,10,,,day,,,,,,,TRUE
+day/gothic3_15_myrtana_explore.ogg,Gothic 1: Myrtana Explore,10,,,day,,,,,,,TRUE
+day/kam_01_spirit.ogg,KaM: Spirit,10,,,day,,,,,,,TRUE
+day/kam_02_busy.ogg,KaM: Busy,10,,,day,,,,,,,TRUE
+day/kam_06_mercenary.ogg,KaM: Mercenary,10,,,day,,,,,,,TRUE
+day/kam_08_the_queen.ogg,KaM: The Queen,10,,,day,,,,,,,TRUE
+day/kam_09_in_the_marketplace.ogg,KaM: In the Marketplace,10,,,day,,,,,,,TRUE
+day/kam_10_on_the_battlefield.ogg,KaM: On the Battlefield,10,,,day,,,,,,,TRUE
+day/kam_11_court_dance.ogg,KaM: Court Dance,10,,,day,,,,,,,TRUE
+day/kam_15_at_court.ogg,KaM: At Court,10,,,day,,,,,,,TRUE
+day/kam_16_entree.ogg,KaM: Entree,10,,,day,,,,,,,TRUE
+day/kam_19_royal_quarters.ogg,KaM: Royal Quarters,10,,,day,,,,,,,TRUE
+day/kam_20_aristocracy.ogg,KaM: Aristocracy,10,,,day,,,,,,,TRUE
+day/kam_21_at_the_harbor.ogg,KaM: At the Harbor,10,,,day,,,,,,,TRUE
+day/kam_24_household.ogg,KaM: Household,10,,,day,,,,,,,TRUE
+day/stronghold_castlejam.ogg,Stronghold: Castle Jam,10,,,day,,,,,,,TRUE
+day/stronghold_happy_times.ogg,Stronghold: Happy Times,10,,,day,,,,,,,TRUE
+day/stronghold_two_mandolins.ogg,Stronghold: Two Mandolins,10,,,day,,,,,,,TRUE
+day/stronghold_under_an_old_oak_tree.ogg,Stronghold: Under an Old Oak Tree,10,,,day,,,,,,,TRUE
+desert/stronghold_crusader_a_strong_spice.ogg,Stronghold Crusader: A Strong Spice,15,,desert,day,,,,,,,
+desert/stronghold_crusader_sandal_maker.ogg,Stronghold Crusader: Sandal Maker,15,,desert,day,,,,,,,
+desert/stronghold_crusader_caravan_ambient.ogg,Stronghold Crusader: Caravan Ambient,15,,desert,,,,,,,,
+desert/stronghold_crusader_dar_meshq.ogg,Stronghold Crusader: Dar Meshq,15,,desert,night,,,,,,,
+desert/stronghold_crusader_the_last_drop.ogg,Stronghold Crusader: The Last Drop,15,,desert,night,,,,,,,
+end/witcher2_souls_in_ruin.ogg,Witcher 2: Souls in Ruin,10,end,,,,,,,,,
+jungle/gothic1_08_swamp_at_night.ogg,Gothic 1: Swamp at Night,15,,jungle,,,,,,,,
+jungle/jungle_aztec_temple.ogg,Jungle: Aztec Temple,15,,jungle,night,,,,,,,
+jungle/jungle_inca_king.ogg,Jungle: Inca King,15,,jungle,,,,,,,,
+nether/diablo1_05_caves.ogg,Diablo 1: Caves,90,the_nether,,,,,,,,,
+nether/gothic2_38_isle_of_irdorath.ogg,Gothic 2: Isle of Irdorath,90,the_nether,,,,,,,,,
+night/banished_14.ogg,Banished 14,10,,,night,,,,,,,
+night/diablo1_02_town.ogg,Diablo 1: Town,10,,,night,,,,,,,
+night/diablo_2_rogue_encampment.ogg,Diablo 2: Rogue Encampment,10,,,night,,,,,,,
+night/gothic1_04_valley_of_mines_at_night.ogg,Gothic 1: Valley of Mines at Night,10,,,night,,,,,,,
+night/gothic3_39_myrtana_at_night.ogg,Gothic 3: Myrtana at Night,10,,,night,,,,,,,
+night/kam_18_struggle.ogg,KaM: Struggle,10,,,night,,,,,,,
+night/stronghold_darktime.ogg,Stronghold: Darktime,10,,,night,,,,,,,
+night/stronghold_exploration.ogg,Stronghold: Exploration,10,,,night,,,,,,,
+night/stronghold_journeys.ogg,Stronghold: Journeys,10,,,night,,,,,,,
+night/stronghold_paranoia.ogg,Stronghold: Paranoia,10,,,night,,,,,,,
+night/valheim_black_forest.ogg,Valheim: Black Forest,10,,,night,,,,,,,
+night/witcher_13_an_ominous_place.ogg,Witcher 1: An Ominous Place,10,,,night,,,,,,,
+night/witcher_34_city.ogg,Witcher 1: City,10,,,night,,,,,,,
+swamp/creepy_swamp_music_murky_swamp.ogg,Creepy Swamp: Murky Swamp,15,,swampland,night,,,,,,,
+swamp/dark_fantasy_music_the_cursed_lands.ogg,Dark Fantasy: The Cursed Lands,15,,swampland,night,,,,,,,
+swamp/mystery_woods_the_chronicles_of_myrtana.ogg,Chronicles of Myrtana: Mystery Woods,15,,swampland,night,,,,,,,
+swamp/swamp_music_haunted_marshes.ogg,Swamp: Haunted Marshes,15,,swampland,day,,,,,,,
+swamp/swamp_music_slithering_bog.ogg,Swamp: Slithering Bog,15,,swampland,day,,,,,,,
+win/kam_14_fanfares.ogg,KaM: Fanfares,500,,,,,,,,wither,,
+win/kam_14_fanfares.ogg,KaM: Fanfares,500,,,,,,,,ender_dragon,,
+heartbeat.ogg,,5,,,,,,,,,TRUE,

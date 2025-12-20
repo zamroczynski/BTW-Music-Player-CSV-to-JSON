@@ -4,576 +4,621 @@
     "priority": 40,
     "conditions": {
       "is_in_cave": true
-    }
+    },
+    "title": "Chronicles of Myrtana: Silver Mine"
   },
   {
     "file": "cave/diablo1_01_intro.ogg",
     "priority": 40,
     "conditions": {
       "is_in_cave": true
-    }
+    },
+    "title": "Diablo 1: Intro"
   },
   {
     "file": "cave/diablo2_cave.ogg",
     "priority": 40,
     "conditions": {
       "is_in_cave": true
-    }
+    },
+    "title": "Diablo 2: Cave"
   },
   {
     "file": "cave/diablo2_crypt.ogg",
     "priority": 40,
     "conditions": {
       "is_in_cave": true
-    }
+    },
+    "title": "Diablo 2: Crypt"
   },
   {
     "file": "cave/diablo2_wilderness.ogg",
     "priority": 40,
     "conditions": {
       "is_in_cave": true
-    }
+    },
+    "title": "Diablo 2: Wilderness"
   },
   {
     "file": "cave/witcher_33_catacombs.ogg",
     "priority": 40,
     "conditions": {
       "is_in_cave": true
-    }
+    },
+    "title": "Witcher 1: Catacombs"
   },
   {
     "file": "cave/witcher_39_outdoor.ogg",
     "priority": 40,
     "conditions": {
       "is_in_cave": true
-    }
+    },
+    "title": "Witcher 1: Outdoor"
   },
   {
     "file": "combat/stronghold_stix_and_stones_medley.ogg",
     "priority": 100,
     "conditions": {
       "is_in_combat": true
-    }
+    },
+    "title": "Stronghold Stix and Stones Medley"
   },
   {
     "file": "combat/witcher_06_last_battle.ogg",
     "priority": 100,
     "conditions": {
       "is_in_combat": true
-    }
-  },
-  {
-    "file": "combat/witcher_06_last_battle.ogg",
-    "priority": 100,
-    "conditions": {
-      "is_in_combat": true
-    }
+    },
+    "title": "Witcher 1: Last Battle"
   },
   {
     "file": "combat/witcher_51_human_battle.ogg",
     "priority": 100,
     "conditions": {
       "is_in_combat": true
-    }
+    },
+    "title": "Witcher 1: Human Battle"
   },
   {
     "file": "combat/witcher_52_monster_battle.ogg",
     "priority": 100,
     "conditions": {
       "is_in_combat": true
-    }
+    },
+    "title": "Witcher 1: Monster Battle"
   },
   {
     "file": "combat/boss/witcher2_the_wild_hunt.ogg",
     "priority": 200,
     "conditions": {
       "boss_type": "wither"
-    }
+    },
+    "title": "Witcher 2: The Wild Hunt"
   },
   {
     "file": "combat/boss/witcher_04_mighty.ogg",
     "priority": 200,
     "conditions": {
       "boss_type": "wither"
-    }
+    },
+    "title": "Witcher 1: Mighty"
   },
   {
     "file": "combat/boss/witcher_53_order_battle.ogg",
     "priority": 200,
     "conditions": {
       "boss_type": "wither"
-    }
+    },
+    "title": "Witcher 1: Order Battle"
   },
   {
     "file": "combat/boss/witcher2_the_wild_hunt.ogg",
     "priority": 200,
     "conditions": {
       "boss_type": "ender_dragon"
-    }
+    },
+    "title": "Witcher 2: The Wild Hunt"
   },
   {
     "file": "combat/boss/witcher_04_mighty.ogg",
     "priority": 200,
     "conditions": {
       "boss_type": "ender_dragon"
-    }
+    },
+    "title": "Witcher 1: Mighty"
   },
   {
     "file": "combat/boss/witcher_53_order_battle.ogg",
     "priority": 200,
     "conditions": {
       "boss_type": "ender_dragon"
-    }
+    },
+    "title": "Witcher 1: Order Battle"
   },
   {
     "file": "day/banished_1.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Banished 1"
   },
   {
     "file": "day/banished_10.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Banished 10"
   },
   {
     "file": "day/banished_11.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Banished 11"
   },
   {
     "file": "day/banished_12.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Banished 12"
   },
   {
     "file": "day/banished_13.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Banished 13"
   },
   {
     "file": "day/banished_15.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Banished 15"
   },
   {
     "file": "day/banished_2.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Banished 2"
   },
   {
     "file": "day/banished_3.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Banished 3"
   },
   {
     "file": "day/banished_4.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Banished 4"
   },
   {
     "file": "day/banished_5.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Banished 5"
   },
   {
     "file": "day/banished_8.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Banished 8"
   },
   {
     "file": "day/banished_9.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Banished 9"
   },
   {
     "file": "day/gothic1_05_old_camp.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Gothic 1: Old Camp"
   },
   {
     "file": "day/gothic3_04_vista_point.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Gothic 3: Vista point"
   },
   {
     "file": "day/gothic3_15_myrtana_explore.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Gothic 1: Myrtana Explore"
   },
   {
     "file": "day/kam_01_spirit.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "KaM: Spirit"
   },
   {
     "file": "day/kam_02_busy.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "KaM: Busy"
   },
   {
     "file": "day/kam_06_mercenary.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "KaM: Mercenary"
   },
   {
     "file": "day/kam_08_the_queen.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "KaM: The Queen"
   },
   {
     "file": "day/kam_09_in_the_marketplace.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "KaM: In the Marketplace"
   },
   {
     "file": "day/kam_10_on_the_battlefield.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "KaM: On the Battlefield"
   },
   {
     "file": "day/kam_11_court_dance.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "KaM: Court Dance"
   },
   {
     "file": "day/kam_15_at_court.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "KaM: At Court"
   },
   {
     "file": "day/kam_16_entree.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "KaM: Entree"
   },
   {
     "file": "day/kam_19_royal_quarters.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "KaM: Royal Quarters"
   },
   {
     "file": "day/kam_20_aristocracy.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "KaM: Aristocracy"
   },
   {
     "file": "day/kam_21_at_the_harbor.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "KaM: At the Harbor"
   },
   {
     "file": "day/kam_24_household.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "KaM: Household"
   },
   {
     "file": "day/stronghold_castlejam.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Stronghold: Castle Jam"
   },
   {
     "file": "day/stronghold_happy_times.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Stronghold: Happy Times"
   },
   {
     "file": "day/stronghold_two_mandolins.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Stronghold: Two Mandolins"
   },
   {
     "file": "day/stronghold_under_an_old_oak_tree.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
-      "time_of_day": "day"
-    }
+      "time_of_day": "day",
+      "is_menu": true
+    },
+    "title": "Stronghold: Under an Old Oak Tree"
   },
   {
     "file": "desert/stronghold_crusader_a_strong_spice.ogg",
     "priority": 15,
     "conditions": {
-      "dimension": "overworld",
       "biome": "desert",
       "time_of_day": "day"
-    }
+    },
+    "title": "Stronghold Crusader: A Strong Spice"
   },
   {
     "file": "desert/stronghold_crusader_sandal_maker.ogg",
     "priority": 15,
     "conditions": {
-      "dimension": "overworld",
       "biome": "desert",
       "time_of_day": "day"
-    }
+    },
+    "title": "Stronghold Crusader: Sandal Maker"
   },
   {
     "file": "desert/stronghold_crusader_caravan_ambient.ogg",
     "priority": 15,
     "conditions": {
-      "dimension": "overworld",
       "biome": "desert"
-    }
+    },
+    "title": "Stronghold Crusader: Caravan Ambient"
   },
   {
     "file": "desert/stronghold_crusader_dar_meshq.ogg",
     "priority": 15,
     "conditions": {
-      "dimension": "overworld",
       "biome": "desert",
       "time_of_day": "night"
-    }
+    },
+    "title": "Stronghold Crusader: Dar Meshq"
   },
   {
     "file": "desert/stronghold_crusader_the_last_drop.ogg",
     "priority": 15,
     "conditions": {
-      "dimension": "overworld",
       "biome": "desert",
       "time_of_day": "night"
-    }
+    },
+    "title": "Stronghold Crusader: The Last Drop"
   },
   {
     "file": "end/witcher2_souls_in_ruin.ogg",
     "priority": 10,
     "conditions": {
       "dimension": "end"
-    }
+    },
+    "title": "Witcher 2: Souls in Ruin"
   },
   {
     "file": "jungle/gothic1_08_swamp_at_night.ogg",
     "priority": 15,
     "conditions": {
-      "dimension": "overworld",
       "biome": "jungle"
-    }
+    },
+    "title": "Gothic 1: Swamp at Night"
   },
   {
     "file": "jungle/jungle_aztec_temple.ogg",
     "priority": 15,
     "conditions": {
-      "dimension": "overworld",
       "biome": "jungle",
       "time_of_day": "night"
-    }
+    },
+    "title": "Jungle: Aztec Temple"
   },
   {
     "file": "jungle/jungle_inca_king.ogg",
     "priority": 15,
     "conditions": {
-      "dimension": "overworld",
       "biome": "jungle"
-    }
+    },
+    "title": "Jungle: Inca King"
   },
   {
     "file": "nether/diablo1_05_caves.ogg",
     "priority": 90,
     "conditions": {
       "dimension": "the_nether"
-    }
+    },
+    "title": "Diablo 1: Caves"
   },
   {
     "file": "nether/gothic2_38_isle_of_irdorath.ogg",
     "priority": 90,
     "conditions": {
       "dimension": "the_nether"
-    }
+    },
+    "title": "Gothic 2: Isle of Irdorath"
   },
   {
     "file": "night/banished_14.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
       "time_of_day": "night"
-    }
+    },
+    "title": "Banished 14"
   },
   {
     "file": "night/diablo1_02_town.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
       "time_of_day": "night"
-    }
+    },
+    "title": "Diablo 1: Town"
   },
   {
     "file": "night/diablo_2_rogue_encampment.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
       "time_of_day": "night"
-    }
+    },
+    "title": "Diablo 2: Rogue Encampment"
   },
   {
     "file": "night/gothic1_04_valley_of_mines_at_night.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
       "time_of_day": "night"
-    }
+    },
+    "title": "Gothic 1: Valley of Mines at Night"
   },
   {
     "file": "night/gothic3_39_myrtana_at_night.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
       "time_of_day": "night"
-    }
+    },
+    "title": "Gothic 3: Myrtana at Night"
   },
   {
     "file": "night/kam_18_struggle.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
       "time_of_day": "night"
-    }
+    },
+    "title": "KaM: Struggle"
   },
   {
     "file": "night/stronghold_darktime.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
       "time_of_day": "night"
-    }
+    },
+    "title": "Stronghold: Darktime"
   },
   {
     "file": "night/stronghold_exploration.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
       "time_of_day": "night"
-    }
+    },
+    "title": "Stronghold: Exploration"
   },
   {
     "file": "night/stronghold_journeys.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
       "time_of_day": "night"
-    }
+    },
+    "title": "Stronghold: Journeys"
   },
   {
     "file": "night/stronghold_paranoia.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
       "time_of_day": "night"
-    }
+    },
+    "title": "Stronghold: Paranoia"
   },
   {
     "file": "night/valheim_black_forest.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
       "time_of_day": "night"
-    }
+    },
+    "title": "Valheim: Black Forest"
   },
   {
     "file": "night/witcher_13_an_ominous_place.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
       "time_of_day": "night"
-    }
+    },
+    "title": "Witcher 1: An Ominous Place"
   },
   {
     "file": "night/witcher_34_city.ogg",
     "priority": 10,
     "conditions": {
-      "dimension": "overworld",
       "time_of_day": "night"
-    }
+    },
+    "title": "Witcher 1: City"
   },
   {
     "file": "swamp/creepy_swamp_music_murky_swamp.ogg",
@@ -581,7 +626,8 @@
     "conditions": {
       "biome": "swampland",
       "time_of_day": "night"
-    }
+    },
+    "title": "Creepy Swamp: Murky Swamp"
   },
   {
     "file": "swamp/dark_fantasy_music_the_cursed_lands.ogg",
@@ -589,7 +635,8 @@
     "conditions": {
       "biome": "swampland",
       "time_of_day": "night"
-    }
+    },
+    "title": "Dark Fantasy: The Cursed Lands"
   },
   {
     "file": "swamp/mystery_woods_the_chronicles_of_myrtana.ogg",
@@ -597,7 +644,8 @@
     "conditions": {
       "biome": "swampland",
       "time_of_day": "night"
-    }
+    },
+    "title": "Chronicles of Myrtana: Mystery Woods"
   },
   {
     "file": "swamp/swamp_music_haunted_marshes.ogg",
@@ -605,7 +653,8 @@
     "conditions": {
       "biome": "swampland",
       "time_of_day": "day"
-    }
+    },
+    "title": "Swamp: Haunted Marshes"
   },
   {
     "file": "swamp/swamp_music_slithering_bog.ogg",
@@ -613,20 +662,30 @@
     "conditions": {
       "biome": "swampland",
       "time_of_day": "day"
-    }
+    },
+    "title": "Swamp: Slithering Bog"
   },
   {
     "file": "win/kam_14_fanfares.ogg",
     "priority": 500,
     "conditions": {
       "victory_after_boss": "wither"
-    }
+    },
+    "title": "KaM: Fanfares"
   },
   {
     "file": "win/kam_14_fanfares.ogg",
     "priority": 500,
     "conditions": {
       "victory_after_boss": "ender_dragon"
+    },
+    "title": "KaM: Fanfares"
+  },
+  {
+    "file": "heartbeat.ogg",
+    "priority": 5,
+    "conditions": {
+      "is_low_health": true
     }
   }
 ]
